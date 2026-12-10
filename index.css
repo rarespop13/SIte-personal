@@ -1,3 +1,4 @@
+
 :root{
     --bg-dark: #151515;
     --bg-light: #0B1410;
@@ -13,16 +14,17 @@
     --skl: hsl(0, 1%, 34%);
     --st: hsl(0, 1%, 50%);
     --negru: hsl(0, 0%, 0%);
-    --bara-bd: hsla(114, 95%, 8%, 0.808);
+    --bara-bd: hsla(113, 11%, 54%, 0.658);
     --button: hsl(0, 0%, 0%);
     --select: rgba(255, 255, 255, 0.568);
     --select-backg: black;
     --scroll: white;
     --skill: rgba(255, 255, 255, 0.125);
+    --bara3: hsl(143, 52%, 49%);
 }
 [data-theme="light"]{
     --bg-dark: #F1F8F3;
-    --bg-light: #E8F3EB;
+    --bg-light: #7e7e7e;
     --text: hsl(0, 0%, 0%);
     --text-muted: hsl(0, 0%, 62%);
     --highlight: hsl(330 0% 39%);
@@ -34,12 +36,12 @@
     --skl: hsl(0, 1%, 34%);
     --st: hsl(0, 1%, 50%);
     --negru: hsl(330 0% 39%);
-    --bara-bd: hsla(120, 25%, 2%, 0.808);
     --button: white;
     --select: rgba(36, 36, 36, 0.486);
     --select-backg: hsl(0, 100%, 100%);
     --scroll: hsl(0, 0%, 100%);
     --skill: rgba(0, 0, 0, 0.342);
+    --bara3: hsl(145, 100%, 39%);
     
 }   
 
@@ -64,9 +66,6 @@ body::-webkit-scrollbar {
   background-color: var(--select);
   color: var(--select-backg);
 }
-
-
-
 .scroll-progress {
     position: fixed;
     top: 0;
@@ -76,10 +75,6 @@ body::-webkit-scrollbar {
     background: #719579;
     z-index: 9999;
 }
-
-
-
-
 #nav{
     width: 15%;
     height: 100dvh;
@@ -97,15 +92,15 @@ body::-webkit-scrollbar {
 }
 .barr{
     justify-content: center;
-    background: var(--bara);
+    background: var(--bara3);
     box-sizing: border-box;
     width: 100px;
     height: 540px;
     margin-left: 25%;
-    margin-top: 30%;
+    margin-top: 20%;
     border: 5px solid var(--bara-bd);
     border-radius: 25px;
-    box-shadow: 1px 2px 2px #052701ce;
+     box-shadow: rgba(0, 0, 0, 0.507) 0px 4px 16px, rgba(17, 17, 26, 0.1) 0px 8px 24px, rgba(17, 17, 26, 0.1) 0px 16px 56px;
     position: fixed;
     position: relative;
     transition: background 0.3s ease;
@@ -146,24 +141,17 @@ button:hover{
     background: var(--scroll);
     transition: width 0.05s linear;
 }
-
-
-
-
-
-
 .corp{
-    position: absolute;
-    margin-left: 15%;
-    height: 100%;
+    margin: 0;
+    height: 100dvh;
     padding: 0%;
 }
 #container{
     width: 100%;
-    margin-top: 40%;
-    margin-left: 10%;
+    margin-top: 30%;
+    margin-left: 70%;
     display: flex;
-    flex-direction: column;
+    flex-direction: row;
 }
 #descriere{ 
     width: 640px;
@@ -198,10 +186,10 @@ button:hover{
     display: flex;
     flex-direction: column;
     position: absolute;
-    width: 50%;
+    width: 17%;
     color: var(--bara);
     text-align: center;
-    margin-left: 120%;
+    margin-left: 45%;
 }
 .portret:hover{
     color: var(--highlight);
@@ -215,9 +203,11 @@ button:hover{
 #eu:hover{
     transform: scale(1.01);
 }
-
-
-
+#skills{
+    margin-left: 70%;
+    width: 100%;
+    margin-top: 20%;
+}
 #skill{
     text-align: left;
     color: var(--primary);
@@ -234,7 +224,6 @@ button:hover{
     height: 75px;
     font-size: 30px;
     color: var(--text);
-    
     margin-top: 1%;
     text-align: center;
     display: flex;
@@ -263,12 +252,10 @@ button:hover{
 #skl4:hover {
     color: rgb(104, 104, 228);
 }
-
-
-
+#prct{margin-left: 70%; width: 100%;}
 #proiecte{
     margin-left: 60%;
-    margin-top: 70%;
+    margin-top: 25%;
     margin-bottom: 15%;
     text-align: center;
     color: var(--text);
@@ -313,7 +300,7 @@ button:hover{
     border-radius: 5px; 
     overflow: hidden;
     transition: border-color 0.3s ease;
-    box-shadow: rgba(0, 0, 0, 0.26) 0px 4px 16px, rgba(17, 17, 26, 0.1) 0px 8px 24px, rgba(17, 17, 26, 0.1) 0px 16px 56px;
+    box-shadow: rgba(0, 0, 0, 0.507) 0px 4px 16px, rgba(17, 17, 26, 0.1) 0px 8px 24px, rgba(17, 17, 26, 0.1) 0px 16px 56px;
 }
 #proj1:hover {
     border: 2px solid var(--highlight);
@@ -351,7 +338,7 @@ button:hover{
     border-radius: 5px; 
     overflow: hidden;
     transition: border-color 0.3s ease;
-    box-shadow: rgba(0, 0, 0, 0.26) 0px 4px 16px, rgba(17, 17, 26, 0.1) 0px 8px 24px, rgba(17, 17, 26, 0.1) 0px 16px 56px;
+    box-shadow: rgba(0, 0, 0, 0.507) 0px 4px 16px, rgba(17, 17, 26, 0.1) 0px 8px 24px, rgba(17, 17, 26, 0.1) 0px 16px 56px;
 }
 #urmeaza:hover {
     border: 2px solid var(--highlight);
@@ -378,7 +365,7 @@ button:hover{
 }
 
 
-
+#contact-sct{margin-left: 60%;width: 100%;}
 #ctc{
     margin-top: 110%;
     width: 190%;
@@ -388,7 +375,7 @@ button:hover{
     border-radius: 999px;
 }
 #contact{
-    color: var(--bara);
+    color: var(--bara3);
     font-size: 75px;
 }
 .contact{
@@ -438,9 +425,6 @@ button:hover{
     color: var(--negru);
     background-color: var(--text);
 }
-
-
-
 #ctc2{
     width: 190%;
     height: 2px;
@@ -452,22 +436,18 @@ button:hover{
     display: flex;
     justify-content: left;
     margin-bottom: 5%;
+    margin-left: 64%;
 }
 #st{
+    width: 188%;
     color: var(--primary);
-    margin-left: -10%;
-}
-#st p{
-    width: 100px;
-    margin-left: 100%;
+    display: flex;
+    flex-direction: row;
+    margin-left: 61%;
 }
 #dr{
-    color: var(--primary);
-    margin-left: 155%;
     text-align: center;
-}
-#dr p{
-    width: 150px;
+    margin-left: auto;
 }
 
 
