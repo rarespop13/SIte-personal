@@ -102,7 +102,7 @@ body::-webkit-scrollbar {
     margin-top: 20%;
     border: 5px solid var(--bara-bd);
     border-radius: 25px;
-     box-shadow: rgba(0, 0, 0, 0.507) 0px 4px 16px, rgba(17, 17, 26, 0.1) 0px 8px 24px, rgba(17, 17, 26, 0.1) 0px 16px 56px;
+    box-shadow: rgba(0, 0, 0, 0.507) 0px 4px 16px, rgba(17, 17, 26, 0.1) 0px 8px 24px, rgba(17, 17, 26, 0.1) 0px 16px 56px;
     position: fixed;
     position: relative;
     transition: background 0.3s ease;
@@ -113,6 +113,7 @@ body::-webkit-scrollbar {
     font-size: 55px;
     color: var(--negru);
     overflow: hidden;
+    justify-content: center;
 }
 #icon{
     margin-bottom: 40%;
@@ -434,12 +435,6 @@ button:hover{
     background-color: var(--primary);
     border-radius: 999px;
 }
-.foot{
-    display: flex;
-    justify-content: left;
-    margin-bottom: 5%;
-    margin-left: 64%;
-}
 #st{
     width: 188%;
     color: var(--primary);
@@ -454,114 +449,82 @@ button:hover{
 
 
 
-
-
-@media (max-width: 825px){
-    body {
-        width: 100%;
-        min-height: 100dvh;
-        overflow-x: hidden;
-    }
+@media (max-width: 400px){
     .corp {
         margin-left: 0;
-        width: 100%;
-        padding-top: 240px;
         box-sizing: border-box;
     }
-    #nav {
-        top: 0;
-        left: 0;
-        height: 10%;
-        margin: 0;
-        margin-left: 43%;
-        z-index: 9999;
+    #container{margin-left: 0;}
+    #skills{margin-left: 1%;}
+    #prct{margin-left: 0;}
+    #contact-sct{margin-left: 0;}
+    #st{
+        width: 90%;
+        margin-left: 0;
         display: block;
-        justify-content: center;
     }
-    #pr {
-        display: none;
+    #dr{
+        margin-top: -5%;
+    }
+    #pr{display: none;}
+    #nav {
+        margin-left: 0;
+        width: 100%;
+        height: 15%;
+        position: relative;
+        position: fixed;
+        z-index: 10;
     }
     .barr {
         rotate: 270deg;
         position: fixed;
-        top: 0;
         transform: translateX(-50%);
-        width: 80px;
-        height: 300px;
-        margin: 0;
-        margin-top: -20%;
-        border-radius: 25px;
-        box-sizing: border-box;
+        width: 20%;
+        height: 260%;
+        margin-left: 40%;
+        margin-top: -205%;
+        position: fixed;
+        position: relative;
     }
-    .navigation {
-        width: 100%;
-        height: 100%;
-        margin: 0;
-        display: flex;
-        flex-direction: column;
-        justify-content: space-evenly;
-        align-items: center;
-        font-size: 35px;
+    .navigation{
+        margin-top: 20%;
+        display: grid;
     }
     button {
-        font-size: 35px;
-        rotate: -270deg;
+        font-size: 55px;
     }
     #icon {
-        margin: 0;
+        margin: -3%;
         rotate: -270deg;
     }
-
-
-
     #container {
         width: 80%;
         margin: 0;
-        margin-top: 10%;
+        margin-top: 0;
         margin-left: 5%;
-        display: flex;
         flex-direction: column;
         align-items: center;
     }
-
     .portret {
         position: relative;
         order: -1;
         width: 60%;
         margin-left: 15%;
-        margin-top: auto;
-        margin-bottom: 60%;
-        display: flex;
+        margin-top: 50%;
+        margin-bottom: 15%;
     }
     #eu {
         width: 100%;
         height: auto;
-        border-radius: 24px;
-        box-sizing: border-box;
-    }
-    #titlu {
-        font-size: 28px;
-        margin: 15px 0 0;
     }
     #descriere {
         width: 100%;
         height: auto;
-        min-height: 700px;
-        box-sizing: border-box;
-        text-align: center;
-        border-radius: 24px;
         padding: 30px 25px;
         margin-left: 15%;
-        margin-top: auto;
-        margin-bottom: 25%;
-        display: flex;
-        flex-direction: column;
-        justify-content: center;
-        align-items: center;
+        margin-bottom: 5%;
     }
     #descriere a {
-        text-decoration: none;
-        color: var(--text);
         font-size: 1em;
     }
     #subtitlu {
@@ -569,58 +532,29 @@ button:hover{
         line-height: 1.6;
         margin: 0;
     }
-    
-
-
-
     #skill {
         font-size: 38px;
-        text-align: left;
-        margin-top: 50px;
-        margin-left: 10%;
-        margin-bottom: 5%;
+        margin-left: 12%;
     }
-
     .grid {
         width: 85%;
-        margin-left: 5%;
+        margin-left: 7%;
         display: grid;
         grid-template-columns: repeat(2, 1fr);
         gap: 10px;
-        margin-bottom: 25%;
+        margin-bottom: 15%;
     }
     .skill {
         width: 100%;
-        height: 75px;
         font-size: 24px;
         margin: 0;
         box-sizing: border-box;
     }
-
-
-
-
-    .proiecte {
-        width: 80%;
-        margin-left: 5%;
-        padding: 0;
-        box-sizing: border-box;
-    }
-    #proiecte {
+    #proiecte{
         width: 100%;
-        text-align: center;
-        color: var(--text);
         font-size: 2rem;
-        margin: 0 0 50px;
+        margin-left: 2%;
     }
-    .proiecte h1::before {
-        display: none;
-    }
-    .proiecte h1::after {
-        display: none;
-    }
-
-
     .boxes {
         position: relative;
         width: 80%;
@@ -629,29 +563,20 @@ button:hover{
         flex-direction: column;
         gap: 30px;
     }
-
-
-
     #proj1 {
         width: 100%;
         height: 380px;
         display: flex;
         margin: 0;
-        text-align: center;
-        flex-direction: column;
-        justify-content: center;
         align-items: center;
         box-sizing: border-box;
-        border-radius: 10px;
     }
     #proiect1 {
         width: 100%;
-        height: 180px;
-        margin-top: 20px;
+        height: auto;
         object-fit: cover;
         box-sizing: border-box;
     }
-
     #proj1 h1 {
         padding: 0 20px;
         font-size: 30px;
@@ -664,21 +589,13 @@ button:hover{
         line-height: 1.5;
         margin-top: 10px;
     }
-
-
-
-    
     #urmeaza {
         width: 100%;
         height: 400px;
         display: flex;
         margin: 0;
-        text-align: center;
-        flex-direction: column;
-        justify-content: center;
         align-items: center;
         box-sizing: border-box;
-        border-radius: 10px;
     }
     #urmeaza1 {
         width: 90%;
@@ -687,38 +604,27 @@ button:hover{
         object-fit: cover;
         box-sizing: border-box;
     }
-
     #urmeaza h1 {
         padding: 0 20px;
         font-size: 30px;
         margin-top: 15px;
     }
-
     #urmeaza p {
         padding: 0 20px;
         font-size: 17px;
         line-height: 1.5;
         margin-top: 10px;
     }
-
-
-
-
-
     #ctc {
-        width: 85%;
-        height: 2px;
+        width: 90%;
         margin-top: 20%;
         margin-left: 5%;
-        box-sizing: border-box;
     }
-
     .contact {
         width: 90%;
         margin-top: 80px;
         margin-left: 5%;
     }
-
     #contact {
         font-size: 55px;
         margin-top: 5%;
@@ -731,16 +637,10 @@ button:hover{
         word-break: break-word;
         line-height: 1.5;
     }
-
-
-
-
-
     .contact2 {
         width: 100%;
         height: auto;
         margin: 30px 0 80px;
-        display: flex;
         gap: 12px;
     }
     .icon {
@@ -750,42 +650,24 @@ button:hover{
         font-size: 30px;
         flex-shrink: 0;
     }
-
-
-
-
     #ctc2 {
-        width: 85%;
+        width: 90%;
         height: 2px;
         margin-top: 20%;
         margin-left: 5%;
         box-sizing: border-box;
     }
-
-    .foot {
-        width: 90%;
-        margin-top: 25px;
+    #st{
+        width: 100%;
         margin-left: 5%;
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
     }
-    #st {
-        margin: 0;
-    }
-    #st p {
-        width: auto;
-        margin: 0;
-    }
-    #dr {
-        margin-left: 20%;
-        text-align: right;
-    }
-    #dr p {
-        width: 80%;
-        margin: 0;
+    #dr{
+        margin-left: 40%;
     }
 }
+
+
+
 
 
 
@@ -1111,3 +993,4 @@ button:hover{
         margin: 0;
     }
 }
+
