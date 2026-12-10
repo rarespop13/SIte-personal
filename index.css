@@ -449,13 +449,14 @@ button:hover{
 
 
 
-@media (max-width: 400px){
-    .corp {
-        margin-left: 0;
-        box-sizing: border-box;
+@media (max-width: 768px){
+    html, body {
+        overflow-x: hidden;
+        max-width: 100%;
+        justify-content: center;
     }
     #container{margin-left: 0;}
-    #skills{margin-left: 1%;}
+    #skills{margin-left: 0;}
     #prct{margin-left: 0;}
     #contact-sct{margin-left: 0;}
     #st{
@@ -468,40 +469,55 @@ button:hover{
     }
     #pr{display: none;}
     #nav {
-        margin-left: 0;
-        width: 100%;
-        height: 15%;
-        position: relative;
         position: fixed;
-        z-index: 10;
+        top: 10px;
+        left: 0;
+        width: 100%;
+        height: auto;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        z-index: 99999;
     }
     .barr {
-        rotate: 270deg;
-        position: fixed;
-        transform: translateX(-50%);
-        width: 20%;
-        height: 260%;
-        margin-left: 40%;
-        margin-top: -205%;
-        position: fixed;
         position: relative;
+        width: 85%;
+        max-width: 420px;
+        height: 65px;
+        margin: 0;
+        transform: none;
+        rotate: none;
+        border-radius: 20px;
+        box-sizing: border-box;
     }
-    .navigation{
-        margin-top: 20%;
-        display: grid;
-    }
-    button {
-        font-size: 55px;
+    .navigation {
+        width: 100%;
+        height: 100%;
+        margin: 0;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-evenly;
+        align-items: center;
+        font-size: 30px;
+        overflow: visible;
     }
     #icon {
-        margin: -3%;
-        rotate: -270deg;
+        margin: 0;
+        rotate: none;
+    }
+    button {
+        font-size: 30px;
+    }
+    .scroll-line {
+        display: none;
     }
     #container {
         width: 80%;
         margin: 0;
         margin-top: 0;
-        margin-left: 5%;
+        margin-left: 4%;
         flex-direction: column;
         align-items: center;
     }
@@ -510,7 +526,7 @@ button:hover{
         order: -1;
         width: 60%;
         margin-left: 15%;
-        margin-top: 50%;
+        margin-top: 38%;
         margin-bottom: 15%;
     }
     #eu {
@@ -626,7 +642,7 @@ button:hover{
         margin-left: 5%;
     }
     #contact {
-        font-size: 55px;
+        font-size: 3rem;
         margin-top: 5%;
         margin-bottom: 0;
         word-break: break-word;
@@ -665,13 +681,6 @@ button:hover{
         margin-left: 40%;
     }
 }
-
-
-
-
-
-
-
 @media (orientation:landscape) and (max-width:1200px){
     body {  
         width: 100%;
@@ -993,4 +1002,3 @@ button:hover{
         margin: 0;
     }
 }
-
