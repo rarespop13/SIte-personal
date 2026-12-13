@@ -25,3 +25,24 @@ document.addEventListener("DOMContentLoaded", function () {
         });
     });
 });
+
+
+
+document.addEventListener("DOMContentLoaded", async () => {
+    const countElement = document.getElementById("visit-count");
+
+    try {
+        const counter = new Counter({
+            workspace: "NUMELE_WORKSPACE-ULUI_TAU"
+        });
+
+        const result = await counter.up("page-views");
+
+        countElement.textContent =
+            result.value.toLocaleString("ro-RO");
+
+    } catch (error) {
+        console.error("Eroare contor:", error);
+        countElement.textContent = "Indisponibil";
+    }
+});
