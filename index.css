@@ -428,6 +428,9 @@ button:hover{
     color: var(--negru);
     background-color: var(--text);
 }
+#linkIn:hover{
+    color: #0A66C2;
+}
 #ctc2{
     width: 190%;
     height: 2px;
