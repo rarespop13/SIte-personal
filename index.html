@@ -1,47 +1,66 @@
 <!DOCTYPE html>
-<html>
+<html lang="ro">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Pop Rareș</title>
+
     <link rel="icon" type="image/png" href="Poze/favicon-32.png">
-    <script src="https://kit.fontawesome.com/5275b23c32.js" crossorigin="anonymous"></script>
     <link rel="stylesheet" href="index.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@6..144,1..1000&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/5275b23c32.js" crossorigin="anonymous"></script>
 </head>
 <body>
-    <div id="nav">
+    <header id="nav">
         <h1 id="pr">Pop Rareș</h1>
-        <div class="barr">
+        <nav class="barr" aria-label="Navigare principală">
             <div class="navigation">
                 <div class="scroll-line"></div>
-                <a href="#despre" id="icon"><i class="fa-solid fa-circle-info"></i></a>
-                <a href="#skil" id="icon"><i class="fa-solid fa-brain"></i></a>
-                <a href="#proiecte" id="icon"><i class="fa-solid fa-folder"></i></a>
-                <a href="#contact" id="icon"><i class="fa-solid fa-at"></i></a>
-                <button id="theme-toggle"><i class="fa-solid fa-sun"></i></button> 
+                <a href="#despre" class="icon-nav" aria-label="Despre mine">
+                    <i class="fa-solid fa-circle-info"></i>
+                </a>
+                <a href="#skills" class="icon-nav" aria-label="Abilități">
+                    <i class="fa-solid fa-brain"></i>
+                </a>
+                <a href="#proiecte" class="icon-nav" aria-label="Proiecte">
+                    <i class="fa-solid fa-folder"></i>
+                </a>
+                <a href="#contact" class="icon-nav" aria-label="Contact">
+                    <i class="fa-solid fa-at"></i>
+                </a>
+                <button id="theme-toggle" type="button" aria-label="Schimbă tema">
+                    <i class="fa-solid fa-sun"></i>
+                </button>
             </div>
-        </div>
-    </div>
-    
+        </nav>
+    </header>
     <main class="corp">
-        <section id="despre">
-        <div id="container">
-            <div id="descriere">
-                <p id="subtitlu">Mă numesc Pop Rareș, am 17 ani, sunt elev în clasa a XI-a la Colegiul Național "Samuil Vulcan" Beiuș, specializarea Matematică-Informatică.<br><br> Pe mine mă pasionează web development-ul, informatica, fotbalul și muzica.
-                    Îmi place să creez site-uri moderne și interactive, să învăț lucruri noi și să îmi dezvolt abilitățile. Pentru mine, programarea este atât o pasiune, cât și o oportunitate de a crea lucruri interesante. <br><br>
-                                Am făcut parte din echipa de fotbal CS Bihorul Beiuș când a terminat pe primul loc in Liga 4 Bihor ediția 2024-2025 și a promovat în liga a III-a. <a href="https://www.facebook.com/reel/1385355882668223?locale=ro_RO" target="_blank" title="Facebook"><i class="fa-solid fa-arrow-turn-up"></i></a>
-                </p>
-            <section id="skil"></section>
+        <section id="despre" aria-label="Despre mine">
+            <div id="container">
+                <div id="descriere">
+                    <p id="subtitlu">
+                        Mă numesc Pop Rareș, am 17 ani, sunt elev în clasa a XI-a la Colegiul Național "Samuil Vulcan" Beiuș, specializarea Matematică-Informatică.
+                        <br><br>
+                        Pe mine mă pasionează web development-ul, informatica, fotbalul și muzica.
+                        Îmi place să creez site-uri moderne și interactive, să învăț lucruri noi și să îmi dezvolt abilitățile. Pentru mine, programarea este atât o pasiune, cât și o oportunitate de a crea lucruri interesante.
+                        <br><br>
+                        Am făcut parte din echipa de fotbal CS Bihorul Beiuș când a terminat pe primul loc in Liga 4 Bihor ediția 2024-2025 și a promovat în liga a III-a.
+                        <a href="https://www.facebook.com/reel/1385355882668223?locale=ro_RO"
+                           target="_blank"
+                           title="Facebook">
+                            <i class="fa-solid fa-arrow-turn-up"></i>
+                        </a>
+                    </p>
+                </div>
+                <div class="portret">
+                    <img id="eu" src="Poze/EUU.jpeg" alt="Portret Pop Rareș">
+                </div>
             </div>
-            <div class="portret">
-                <img id="eu" src="Poze/EUU.jpeg" alt="Eu">
-            </div>
-        </div>
         </section>
-        <section id="skills">
+        <section id="skills" aria-label="Abilitățile mele">
             <h1 id="skill">Abilitățile mele:</h1>
             <div class="grid">
                 <div id="skl1" class="skill">HTML</div>
@@ -50,43 +69,81 @@
                 <div id="skl4" class="skill">C++</div>
             </div>
         </section>
-        <section id="prct">
+        <section id="prct" aria-label="Proiecte">
             <div class="proiecte">
                 <h1 id="proiecte">Proiecte</h1>
             </div>
             <div class="boxes">
-                <div id="proj1">
-                    <div><img id="proiect1" src="Poze/Siite.jpg" title="Site personal" alt="Site personal - poza"></div>
+                <article id="proj1">
+                    <div>
+                        <img id="proiect1"
+                             src="Poze/Siite.jpg"
+                             title="Site personal"
+                             alt="Site personal - poza">
+                    </div>
                     <h1>Site personal</h1>
-                    <p>Un site personal unde îmi prezint pasiunile, proiectele și lucrurile care mă reprezintă.</p>
-                </div>
-                <div id="urmeaza">
-                    <div><img id="urmeaza1" src="Poze/csoon.png"></div>
+                    <p>
+                        Un site personal unde îmi prezint pasiunile, proiectele și lucrurile care mă reprezintă.
+                    </p>
+                </article>
+                <article id="urmeaza">
+                    <div>
+                        <img id="urmeaza1"
+                             src="Poze/csoon.png"
+                             alt="Proiect în lucru">
+                    </div>
                     <h1>În lucru...</h1>
-                    <p>O idee nouă devine realitate, rămâi aproape pentru lansare.</p>
-                </div>
+                    <p>
+                        O idee nouă devine realitate, rămâi aproape pentru lansare.
+                    </p>
+                </article>
             </div>
         </section>
-        <section id="contact-sct">
-        <hr id="ctc">
-        <div class="contact">
-            <h1 id="contact">CONTACT</h1>
-            <p id="email"><b>poprarescontact@gmail.com</b></p>
-            <div class="contact2">
-                <a href="https://www.instagram.com/poprarees/" target="_blank" title="poprarees"><div id="insta" class="icon"><i class="fa-brands fa-instagram"></i></div></a>
-                <a href="https://www.facebook.com/pop.rares.7777" target="_blank" title="pop.rares.7777"><div id="facebook" class="icon"><i class="fa-brands fa-facebook"></i></div></a>
-                <a href="https://www.linkedin.com/in/rares-cristian-pop-36222626a/" target="_blank" title="rarespop13"><div id="linkIn" class="icon"><i class="fa-brands fa-linkedin"></i></div></a>
-                <a href="https://github.com/rarespop13" target="_blank" title="rarespop13"><div id="github" class="icon"><i class="fa-brands fa-github"></i></div></a>
+        <section id="contact-sct" aria-label="Contact">
+            <hr id="ctc">
+            <div class="contact">
+                <h1 id="contact">CONTACT</h1>
+                <p id="email">
+                    <b>poprarescontact@gmail.com</b>
+                </p>
+                <div class="contact2">
+                    <a href="https://www.instagram.com/poprarees/"
+                       target="_blank"
+                       title="poprarees">
+                        <div id="insta" class="icon">
+                            <i class="fa-brands fa-instagram"></i>
+                        </div>
+                    </a>
+                    <a href="https://www.facebook.com/pop.rares.7777"
+                       target="_blank"
+                       title="pop.rares.7777">
+                        <div id="facebook" class="icon">
+                            <i class="fa-brands fa-facebook"></i>
+                        </div>
+                    </a>
+                    <a href="https://www.linkedin.com/in/rares-cristian-pop-36222626a/"
+                       target="_blank"
+                       title="rarespop13">
+                        <div id="linkIn" class="icon">
+                            <i class="fa-brands fa-linkedin"></i>
+                        </div>
+                    </a>
+                    <a href="https://github.com/rarespop13"
+                       target="_blank"
+                       title="rarespop13">
+                        <div id="github" class="icon">
+                            <i class="fa-brands fa-github"></i>
+                        </div>
+                    </a>
+                </div>
             </div>
-        </div>
-        <hr id="ctc2">
-    </section>
-        <div id="st">
-            <p>Creat manual</p>
-            <p id="dr">© Pop Rareș 2026</p>
+            <hr id="ctc2">
+        </section>
+        <div id="foot">
+            <p id="stanga">Creat manual</p>
+            <p id="dreapta">© Pop Rareș 2026</p>
         </div>
     </main>
+    <script src="index.js"></script>
 </body>
-<script src="index.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/counterapi/dist/counter.browser.min.js"></script>
 </html>
