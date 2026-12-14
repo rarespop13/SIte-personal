@@ -1,4 +1,3 @@
-
 :root{
     --bg-dark: #151515;
     --bg-light: hsl(153, 29%, 6%);
@@ -115,11 +114,11 @@ body::-webkit-scrollbar {
     overflow: hidden;
     justify-content: center;
 }
-#icon{
+.icon-nav{
     margin-bottom: 40%;
     color: var(--text-muted);
 }
-#icon:hover{
+.icon-nav:hover{
     color: var(--negru);
 }
 button { 
@@ -438,19 +437,14 @@ button:hover{
     background-color: var(--primary);
     border-radius: 999px;
 }
-#st{
-    width: 188%;
-    color: var(--primary);
+
+#foot {
+    width: 250%;
     display: flex;
     flex-direction: row;
-    margin-left: 61%;
 }
-#dr{
-    text-align: center;
-    margin-left: auto;
-}
-
-
+#stanga{margin-left: 25%;}
+#dreapta{margin-left: 60%;}
 
 @media (max-width: 768px){
     html, body {
@@ -462,14 +456,6 @@ button:hover{
     #skills{margin-left: 0;}
     #prct{margin-left: 0;}
     #contact-sct{margin-left: 0;}
-    #st{
-        width: 90%;
-        margin-left: 0;
-        display: block;
-    }
-    #dr{
-        margin-top: -5%;
-    }
     #pr{display: none;}
     #nav {
         position: fixed;
@@ -506,7 +492,7 @@ button:hover{
         font-size: 30px;
         overflow: visible;
     }
-    #icon {
+    .icon-nav {
         margin: 0;
         rotate: none;
     }
@@ -676,13 +662,9 @@ button:hover{
         margin-left: 5%;
         box-sizing: border-box;
     }
-    #st{
-        width: 100%;
-        margin-left: 5%;
-    }
-    #dr{
-        margin-left: 40%;
-    }
+    #foot{margin-left: 0;flex-direction: column;gap: 0px;}
+    #stanga{margin-left: 2%;}
+    #dreapta{margin-left: 2%;margin-top: -1%;}
 }
 @media (orientation:landscape) and (max-width:1200px){
     body {  
@@ -739,7 +721,7 @@ button:hover{
         font-size: 35px;
         rotate: -270deg;
     }
-    #icon {
+    .icon-nav {
         margin: 0;
         rotate: -270deg;
     }
